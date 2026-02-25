@@ -7,7 +7,7 @@ import { formatMoney, normalizeText } from "./utils";
 
 const T = {
   ar: {
-    portal: "بوابة الأسعار المهنية",
+    portal: "قائمة الاسعار",
     subtitle: "قائمة اسعار المنتجات الطبية البيطرية",
     categories: "الأقسام",
     chooseCategory: "اختار قسم علشان تشوف المنتجات",
