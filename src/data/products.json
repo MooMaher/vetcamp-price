@@ -1,0 +1,1187 @@
+{
+  "meta": {
+    "title": "VetCamp Price Portal",
+    "currency": "EGP",
+    "columns": [
+      "الصنف",
+      "جملة",
+      "تجزئة"
+    ],
+    "source": "Happy Tails Pricelist (Feb.) .PDF",
+    "brand": "VetCamp",
+    "lang_default": "ar"
+  },
+  "categories": [
+    {
+      "key": "gloves",
+      "ar": "قفازات",
+      "en": "Gloves",
+      "icon": "🧤"
+    },
+    {
+      "key": "syringes",
+      "ar": "سرنجات",
+      "en": "Syringes",
+      "icon": "💉"
+    },
+    {
+      "key": "cannulas",
+      "ar": "كانيولات",
+      "en": "Cannulas",
+      "icon": "🩸"
+    },
+    {
+      "key": "fluids",
+      "ar": "محاليل",
+      "en": "IV Fluids",
+      "icon": "🧪"
+    },
+    {
+      "key": "disinfectants",
+      "ar": "مطهرات",
+      "en": "Disinfectants",
+      "icon": "🧴"
+    },
+    {
+      "key": "dressings",
+      "ar": "شاش وضمادات",
+      "en": "Dressings & Gauze",
+      "icon": "🩹"
+    },
+    {
+      "key": "sutures",
+      "ar": "خيوط جراحة",
+      "en": "Sutures",
+      "icon": "🧵"
+    },
+    {
+      "key": "lab",
+      "ar": "مستلزمات معمل",
+      "en": "Lab Supplies",
+      "icon": "🔬"
+    },
+    {
+      "key": "devices",
+      "ar": "أجهزة بسيطة",
+      "en": "Devices",
+      "icon": "🩺"
+    },
+    {
+      "key": "misc",
+      "ar": "أخرى",
+      "en": "Other",
+      "icon": "📦"
+    }
+  ],
+  "items": [
+    {
+      "id": "p1-1",
+      "name": "latex gloves ﻣﺎلﻴﺰي",
+      "wholesale": 1600.0,
+      "retail": 170.0,
+      "page": 1,
+      "category": "gloves",
+      "name_ar": "latex gloves ﻣﺎلﻴﺰي",
+      "name_en": "latex gloves ﻣﺎلﻴﺰي"
+    },
+    {
+      "id": "p1-2",
+      "name": "٠٥ق ﻧـﺎﻳـﻠــﻮن ﻓــﺤــــﺺ جﻮاﻧـﺘــﻰ",
+      "wholesale": 8.0,
+      "retail": null,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "٠٥ق ﻧـﺎﻳـﻠــﻮن ﻓــﺤــــﺺ جﻮاﻧـﺘــﻰ",
+      "name_en": "٠٥ق ﻧـﺎﻳـﻠــﻮن ﻓــﺤــــﺺ جﻮاﻧـﺘــﻰ"
+    },
+    {
+      "id": "p1-3",
+      "name": "٠٠١ق ﻧـﺎﻳـﻠــﻮن ﻓــﺤــــﺺ جﻮاﻧـﺘــﻰ",
+      "wholesale": 14.0,
+      "retail": null,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "٠٠١ق ﻧـﺎﻳـﻠــﻮن ﻓــﺤــــﺺ جﻮاﻧـﺘــﻰ",
+      "name_en": "٠٠١ق ﻧـﺎﻳـﻠــﻮن ﻓــﺤــــﺺ جﻮاﻧـﺘــﻰ"
+    },
+    {
+      "id": "p1-4",
+      "name": "ﻛﻴﻠﻮ 3 أولﻲ درجﺔ (C-fold) ﻣﻨﺎدﻳﻞ",
+      "wholesale": 310.0,
+      "retail": 17.0,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "ﻛﻴﻠﻮ 3 أولﻲ درجﺔ (C-fold) ﻣﻨﺎدﻳﻞ",
+      "name_en": "ﻛﻴﻠﻮ 3 أولﻲ درجﺔ (C-fold) ﻣﻨﺎدﻳﻞ"
+    },
+    {
+      "id": "p1-5",
+      "name": "جﻢ 900 أولﻲ درجﺔ ﻣﻄﺒﺦ رول",
+      "wholesale": 540.0,
+      "retail": 95.0,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "جﻢ 900 أولﻲ درجﺔ ﻣﻄﺒﺦ رول",
+      "name_en": "جﻢ 900 أولﻲ درجﺔ ﻣﻄﺒﺦ رول"
+    },
+    {
+      "id": "p1-6",
+      "name": "pi 150 ﻣﺎﺳﻜﻮ ﺳﻢ3 ﺳﺮﻧﺠﺔ",
+      "wholesale": 235.0,
+      "retail": 1.7,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "pi 150 ﻣﺎﺳﻜﻮ ﺳﻢ3 ﺳﺮﻧﺠﺔ",
+      "name_en": "pi 150 ﻣﺎﺳﻜﻮ ﺳﻢ3 ﺳﺮﻧﺠﺔ"
+    },
+    {
+      "id": "p1-7",
+      "name": "pi 120 ﻣﺎﺳﻜﻮ ﺳﻢ5 ﺳﺮﻧﺠﺔ",
+      "wholesale": 235.0,
+      "retail": 2.1,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "pi 120 ﻣﺎﺳﻜﻮ ﺳﻢ5 ﺳﺮﻧﺠﺔ",
+      "name_en": "pi 120 ﻣﺎﺳﻜﻮ ﺳﻢ5 ﺳﺮﻧﺠﺔ"
+    },
+    {
+      "id": "p1-8",
+      "name": "pi 250 الﺪولﻴﺔ ﺳﻢ3 ﺳﺮﻧﺠﺔ",
+      "wholesale": 310.0,
+      "retail": 1.3,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "pi 250 الﺪولﻴﺔ ﺳﻢ3 ﺳﺮﻧﺠﺔ",
+      "name_en": "pi 250 الﺪولﻴﺔ ﺳﻢ3 ﺳﺮﻧﺠﺔ"
+    },
+    {
+      "id": "p1-9",
+      "name": "pi 200 الﺪولﻴﺔ ﺳﻢ5 ﺳﺮﻧﺠﺔ",
+      "wholesale": 310.0,
+      "retail": 1.625,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "pi 200 الﺪولﻴﺔ ﺳﻢ5 ﺳﺮﻧﺠﺔ",
+      "name_en": "pi 200 الﺪولﻴﺔ ﺳﻢ5 ﺳﺮﻧﺠﺔ"
+    },
+    {
+      "id": "p1-10",
+      "name": "pi 300 أرو ﺳﻢ3 ﺳﺮﻧﺠﺔ",
+      "wholesale": 360.0,
+      "retail": 1.25,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "pi 300 أرو ﺳﻢ3 ﺳﺮﻧﺠﺔ",
+      "name_en": "pi 300 أرو ﺳﻢ3 ﺳﺮﻧﺠﺔ"
+    },
+    {
+      "id": "p1-11",
+      "name": "pi 200 أرو ﺳﻢ5 ﺳﺮﻧﺠﺔ",
+      "wholesale": 300.0,
+      "retail": 1.55,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "pi 200 أرو ﺳﻢ5 ﺳﺮﻧﺠﺔ",
+      "name_en": "pi 200 أرو ﺳﻢ5 ﺳﺮﻧﺠﺔ"
+    },
+    {
+      "id": "p1-12",
+      "name": "pi(100/150 أرو ﺳﻢ10 ﺳﺮﻧﺠﺔ",
+      "wholesale": 215.0,
+      "retail": 2.5,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "pi(100/150 أرو ﺳﻢ10 ﺳﺮﻧﺠﺔ",
+      "name_en": "pi(100/150 أرو ﺳﻢ10 ﺳﺮﻧﺠﺔ"
+    },
+    {
+      "id": "p1-13",
+      "name": "-أرو ﺳﻢ20 ﺳﺮﻧﺠﺔ",
+      "wholesale": 10.0,
+      "retail": null,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "-أرو ﺳﻢ20 ﺳﺮﻧﺠﺔ",
+      "name_en": "-أرو ﺳﻢ20 ﺳﺮﻧﺠﺔ"
+    },
+    {
+      "id": "p1-14",
+      "name": "-أرو ﺳﻢ50 ﺳﺮﻧﺠﺔ",
+      "wholesale": 15.0,
+      "retail": null,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "-أرو ﺳﻢ50 ﺳﺮﻧﺠﺔ",
+      "name_en": "-أرو ﺳﻢ50 ﺳﺮﻧﺠﺔ"
+    },
+    {
+      "id": "p1-15",
+      "name": "pi 250 ﻣﺎﺳﻜﻮ اﻧﺴﻮلﻴﻦ ﺳﺮﻧﺠﺔ",
+      "wholesale": 485.0,
+      "retail": 1.99,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "pi 250 ﻣﺎﺳﻜﻮ اﻧﺴﻮلﻴﻦ ﺳﺮﻧﺠﺔ",
+      "name_en": "pi 250 ﻣﺎﺳﻜﻮ اﻧﺴﻮلﻴﻦ ﺳﺮﻧﺠﺔ"
+    },
+    {
+      "id": "p1-16",
+      "name": "pi 300   دولﻴﺔ اﻧﺴﻮلﻴﻦ ﺳﺮﻧﺠﺔ",
+      "wholesale": 485.0,
+      "retail": 1.666,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "pi 300   دولﻴﺔ اﻧﺴﻮلﻴﻦ ﺳﺮﻧﺠﺔ",
+      "name_en": "pi 300   دولﻴﺔ اﻧﺴﻮلﻴﻦ ﺳﺮﻧﺠﺔ"
+    },
+    {
+      "id": "p1-17",
+      "name": "pi 100      أرو اﻧﺴﻮلﻴﻦ ﺳﺮﻧﺠﺔ",
+      "wholesale": 161.0,
+      "retail": 1.716,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "pi 100      أرو اﻧﺴﻮلﻴﻦ ﺳﺮﻧﺠﺔ",
+      "name_en": "pi 100      أرو اﻧﺴﻮلﻴﻦ ﺳﺮﻧﺠﺔ"
+    },
+    {
+      "id": "p1-18",
+      "name": "cannula ultra blue",
+      "wholesale": 690.0,
+      "retail": 7.25,
+      "page": 1,
+      "category": "cannulas",
+      "name_ar": "cannula ultra blue",
+      "name_en": "cannula ultra blue"
+    },
+    {
+      "id": "p1-19",
+      "name": "cannula ultra purple",
+      "wholesale": 1025.0,
+      "retail": 10.5,
+      "page": 1,
+      "category": "cannulas",
+      "name_ar": "cannula ultra purple",
+      "name_en": "cannula ultra purple"
+    },
+    {
+      "id": "p1-20",
+      "name": "cannula ultra pink",
+      "wholesale": 690.0,
+      "retail": 7.25,
+      "page": 1,
+      "category": "cannulas",
+      "name_ar": "cannula ultra pink",
+      "name_en": "cannula ultra pink"
+    },
+    {
+      "id": "p1-21",
+      "name": "cannula ultra yellow",
+      "wholesale": 852.0,
+      "retail": 8.85,
+      "page": 1,
+      "category": "cannulas",
+      "name_ar": "cannula ultra yellow",
+      "name_en": "cannula ultra yellow"
+    },
+    {
+      "id": "p1-22",
+      "name": "cannula ultra Butteﬂy(19)",
+      "wholesale": 1530.0,
+      "retail": 16.0,
+      "page": 1,
+      "category": "cannulas",
+      "name_ar": "cannula ultra Butteﬂy(19)",
+      "name_en": "cannula ultra Butteﬂy(19)"
+    },
+    {
+      "id": "p1-23",
+      "name": "cannula ultra Butteﬂy(27)",
+      "wholesale": 1660.0,
+      "retail": 17.5,
+      "page": 1,
+      "category": "cannulas",
+      "name_ar": "cannula ultra Butteﬂy(27)",
+      "name_en": "cannula ultra Butteﬂy(27)"
+    },
+    {
+      "id": "p1-24",
+      "name": "NaCl 0.9% (normal Saline)",
+      "wholesale": 370.0,
+      "retail": 19.5,
+      "page": 1,
+      "category": "fluids",
+      "name_ar": "NaCl 0.9% (normal Saline)",
+      "name_en": "NaCl 0.9% (normal Saline)"
+    },
+    {
+      "id": "p1-25",
+      "name": "Ringer acetate",
+      "wholesale": 380.0,
+      "retail": 20.0,
+      "page": 1,
+      "category": "fluids",
+      "name_ar": "Ringer acetate",
+      "name_en": "Ringer acetate"
+    },
+    {
+      "id": "p1-26",
+      "name": "Glucose 5%",
+      "wholesale": 410.0,
+      "retail": 21.0,
+      "page": 1,
+      "category": "fluids",
+      "name_ar": "Glucose 5%",
+      "name_en": "Glucose 5%"
+    },
+    {
+      "id": "p1-27",
+      "name": "Ringer lactate",
+      "wholesale": 470.0,
+      "retail": 24.0,
+      "page": 1,
+      "category": "fluids",
+      "name_ar": "Ringer lactate",
+      "name_en": "Ringer lactate"
+    },
+    {
+      "id": "p1-28",
+      "name": "(٠٥ق ﺑﺎﻛﺖ) ﺳﺎلﻮﺳﻴﺖ",
+      "wholesale": 1575.0,
+      "retail": 33.0,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "(٠٥ق ﺑﺎﻛﺖ) ﺳﺎلﻮﺳﻴﺖ",
+      "name_en": "(٠٥ق ﺑﺎﻛﺖ) ﺳﺎلﻮﺳﻴﺖ"
+    },
+    {
+      "id": "p1-29",
+      "name": "ﻣﺼﺮي ﻣﺤﻠﻮل جﻬﺎز",
+      "wholesale": 5.5,
+      "retail": null,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "ﻣﺼﺮي ﻣﺤﻠﻮل جﻬﺎز",
+      "name_en": "ﻣﺼﺮي ﻣﺤﻠﻮل جﻬﺎز"
+    },
+    {
+      "id": "p1-30",
+      "name": "ﻣﺎﺳﻜﻮ ﻣﺤﻠﻮل جﻬﺎز",
+      "wholesale": 8.0,
+      "retail": null,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "ﻣﺎﺳﻜﻮ ﻣﺤﻠﻮل جﻬﺎز",
+      "name_en": "ﻣﺎﺳﻜﻮ ﻣﺤﻠﻮل جﻬﺎز"
+    },
+    {
+      "id": "p1-31",
+      "name": "ألﺘﺮا ﻣﺤﻠﻮل جﻬﺎز",
+      "wholesale": 8.0,
+      "retail": null,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "ألﺘﺮا ﻣﺤﻠﻮل جﻬﺎز",
+      "name_en": "ألﺘﺮا ﻣﺤﻠﻮل جﻬﺎز"
+    },
+    {
+      "id": "p1-32",
+      "name": "20-18-16م ﺳﻴﻠﻴﻜﻮن ﻗﺴﻄﺮة",
+      "wholesale": 80.0,
+      "retail": null,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "20-18-16م ﺳﻴﻠﻴﻜﻮن ﻗﺴﻄﺮة",
+      "name_en": "20-18-16م ﺳﻴﻠﻴﻜﻮن ﻗﺴﻄﺮة"
+    },
+    {
+      "id": "p1-33",
+      "name": "20-18-16-12-10-8-6م ﻧﻴﻠﺘﻮن ﻗﺴﻄﺮة",
+      "wholesale": 4.5,
+      "retail": null,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "20-18-16-12-10-8-6م ﻧﻴﻠﺘﻮن ﻗﺴﻄﺮة",
+      "name_en": "20-18-16-12-10-8-6م ﻧﻴﻠﺘﻮن ﻗﺴﻄﺮة"
+    },
+    {
+      "id": "p1-34",
+      "name": "24-22-20-18-16-12-10-8-6م ﻓﻮلﻰ ﻗﺴﻄﺮة",
+      "wholesale": 33.0,
+      "retail": null,
+      "page": 1,
+      "category": "misc",
+      "name_ar": "24-22-20-18-16-12-10-8-6م ﻓﻮلﻰ ﻗﺴﻄﺮة",
+      "name_en": "24-22-20-18-16-12-10-8-6م ﻓﻮلﻰ ﻗﺴﻄﺮة"
+    },
+    {
+  "id": "999",
+  "name_ar": "اسم المنتج ",
+  "name_en": "test",
+  "category": "syringes",
+  "wholesale": 120,
+  "retail": 150,
+  "unit": "pcs"
+    },
+    {
+      "id": "p2-35",
+      "name": "plain- EDTA -sod. citrate ق 100دم جﻤﻊ اﻧﺎﺑﻴﺐ",
+      "wholesale": 190.0,
+      "retail": null,
+      "page": 2,
+      "category": "lab",
+      "name_ar": "plain- EDTA -sod. citrate ق 100دم جﻤﻊ اﻧﺎﺑﻴﺐ",
+      "name_en": "plain- EDTA -sod. citrate ق 100دم جﻤﻊ اﻧﺎﺑﻴﺐ"
+    },
+    {
+      "id": "p2-36",
+      "name": "SST اﺻﻔﺮ ق 100دم جﻤﻊ اﻧﺎﺑﻴﺐ",
+      "wholesale": 355.0,
+      "retail": null,
+      "page": 2,
+      "category": "lab",
+      "name_ar": "SST اﺻﻔﺮ ق 100دم جﻤﻊ اﻧﺎﺑﻴﺐ",
+      "name_en": "SST اﺻﻔﺮ ق 100دم جﻤﻊ اﻧﺎﺑﻴﺐ"
+    },
+    {
+      "id": "p2-37",
+      "name": "Vaccryl surcryl (round/cut)",
+      "wholesale": 575.0,
+      "retail": 52.0,
+      "page": 2,
+      "category": "sutures",
+      "name_ar": "Vaccryl surcryl (round/cut)",
+      "name_en": "Vaccryl surcryl (round/cut)"
+    },
+    {
+      "id": "p2-38",
+      "name": "Prolyne",
+      "wholesale": 440.0,
+      "retail": 40.0,
+      "page": 2,
+      "category": "sutures",
+      "name_ar": "Prolyne",
+      "name_en": "Prolyne"
+    },
+    {
+      "id": "p2-39",
+      "name": "Silk",
+      "wholesale": 360.0,
+      "retail": null,
+      "page": 2,
+      "category": "sutures",
+      "name_ar": "Silk",
+      "name_en": "Silk"
+    },
+    {
+      "id": "p2-40",
+      "name": "Betadine 60 ml",
+      "wholesale": 25.0,
+      "retail": null,
+      "page": 2,
+      "category": "disinfectants",
+      "name_ar": "Betadine 60 ml",
+      "name_en": "Betadine 60 ml"
+    },
+    {
+      "id": "p2-41",
+      "name": "Betadine 60 ml الﻨﻴﻞ",
+      "wholesale": 50.0,
+      "retail": null,
+      "page": 2,
+      "category": "disinfectants",
+      "name_ar": "Betadine 60 ml الﻨﻴﻞ",
+      "name_en": "Betadine 60 ml الﻨﻴﻞ"
+    },
+    {
+      "id": "p2-42",
+      "name": "Betadine 1 litre Venbiodine",
+      "wholesale": 330.0,
+      "retail": null,
+      "page": 2,
+      "category": "disinfectants",
+      "name_ar": "Betadine 1 litre Venbiodine",
+      "name_en": "Betadine 1 litre Venbiodine"
+    },
+    {
+      "id": "p2-43",
+      "name": "Betadine 1 litre el ahram",
+      "wholesale": 170.0,
+      "retail": null,
+      "page": 2,
+      "category": "disinfectants",
+      "name_ar": "Betadine 1 litre el ahram",
+      "name_en": "Betadine 1 litre el ahram"
+    },
+    {
+      "id": "p2-44",
+      "name": "Betadine 4 litre 3M",
+      "wholesale": 475.0,
+      "retail": null,
+      "page": 2,
+      "category": "disinfectants",
+      "name_ar": "Betadine 4 litre 3M",
+      "name_en": "Betadine 4 litre 3M"
+    },
+    {
+      "id": "p2-45",
+      "name": "Betadine 4 litre أﻛﻤﺎدﻳﻦ",
+      "wholesale": 1160.0,
+      "retail": null,
+      "page": 2,
+      "category": "disinfectants",
+      "name_ar": "Betadine 4 litre أﻛﻤﺎدﻳﻦ",
+      "name_en": "Betadine 4 litre أﻛﻤﺎدﻳﻦ"
+    },
+    {
+      "id": "p2-46",
+      "name": "Betadine 4 litre الﻔﺮﻋﻮﻧﻴﺔ",
+      "wholesale": 1200.0,
+      "retail": null,
+      "page": 2,
+      "category": "disinfectants",
+      "name_ar": "Betadine 4 litre الﻔﺮﻋﻮﻧﻴﺔ",
+      "name_en": "Betadine 4 litre الﻔﺮﻋﻮﻧﻴﺔ"
+    },
+    {
+      "id": "p2-47",
+      "name": "ﺑﺨﺎخ اﺳﺘﺜﻤﺎري لﺘﺮ 1 %70 ﻛﺤﻮل",
+      "wholesale": 65.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "ﺑﺨﺎخ اﺳﺘﺜﻤﺎري لﺘﺮ 1 %70 ﻛﺤﻮل",
+      "name_en": "ﺑﺨﺎخ اﺳﺘﺜﻤﺎري لﺘﺮ 1 %70 ﻛﺤﻮل"
+    },
+    {
+      "id": "p2-48",
+      "name": "egyptpharma لﺘﺮ 1  %70  ﻛﺤﻮل",
+      "wholesale": 55.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "egyptpharma لﺘﺮ 1  %70  ﻛﺤﻮل",
+      "name_en": "egyptpharma لﺘﺮ 1  %70  ﻛﺤﻮل"
+    },
+    {
+      "id": "p2-49",
+      "name": "egyptpharma لﺘﺮ 20 %70 ﻛﺤﻮل",
+      "wholesale": 530.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "egyptpharma لﺘﺮ 20 %70 ﻛﺤﻮل",
+      "name_en": "egyptpharma لﺘﺮ 20 %70 ﻛﺤﻮل"
+    },
+    {
+      "id": "p2-50",
+      "name": "الﻌﺎلﻤﻴﺔ لﺘﺮ %70 ﻛﺤﻮل",
+      "wholesale": 90.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "الﻌﺎلﻤﻴﺔ لﺘﺮ %70 ﻛﺤﻮل",
+      "name_en": "الﻌﺎلﻤﻴﺔ لﺘﺮ %70 ﻛﺤﻮل"
+    },
+    {
+      "id": "p2-51",
+      "name": "الﻌﺎلﻤﻴﺔ لﺘﺮ ٥ %70 ﻛﺤﻮل",
+      "wholesale": 320.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "الﻌﺎلﻤﻴﺔ لﺘﺮ ٥ %70 ﻛﺤﻮل",
+      "name_en": "الﻌﺎلﻤﻴﺔ لﺘﺮ ٥ %70 ﻛﺤﻮل"
+    },
+    {
+      "id": "p2-52",
+      "name": "الﻌﺎلﻤﻴﺔ ٠٢لﺘﺮ%70 ﻛﺤﻮل",
+      "wholesale": 1040.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "الﻌﺎلﻤﻴﺔ ٠٢لﺘﺮ%70 ﻛﺤﻮل",
+      "name_en": "الﻌﺎلﻤﻴﺔ ٠٢لﺘﺮ%70 ﻛﺤﻮل"
+    },
+    {
+      "id": "p2-53",
+      "name": "(أﻛﻤﺎ) لﺘﺮ ٤ ﺳﺎﻓﻠﻮن",
+      "wholesale": 150.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "(أﻛﻤﺎ) لﺘﺮ ٤ ﺳﺎﻓﻠﻮن",
+      "name_en": "(أﻛﻤﺎ) لﺘﺮ ٤ ﺳﺎﻓﻠﻮن"
+    },
+    {
+      "id": "p2-54",
+      "name": "لﺘﺮ ١ %99 ﻛﺤﻮل",
+      "wholesale": 80.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "لﺘﺮ ١ %99 ﻛﺤﻮل",
+      "name_en": "لﺘﺮ ١ %99 ﻛﺤﻮل"
+    },
+    {
+      "id": "p2-55",
+      "name": "(Slides) ﻣﻴﻜﺮوﺳﻜﻮب ﻓﺤﺺ ﺷﺮاﺋﺢ",
+      "wholesale": 50.0,
+      "retail": null,
+      "page": 2,
+      "category": "lab",
+      "name_ar": "(Slides) ﻣﻴﻜﺮوﺳﻜﻮب ﻓﺤﺺ ﺷﺮاﺋﺢ",
+      "name_en": "(Slides) ﻣﻴﻜﺮوﺳﻜﻮب ﻓﺤﺺ ﺷﺮاﺋﺢ"
+    },
+    {
+      "id": "p2-56",
+      "name": "250ml ﺳﻮﻧﺎر جﻴﻞ",
+      "wholesale": 18.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "250ml ﺳﻮﻧﺎر جﻴﻞ",
+      "name_en": "250ml ﺳﻮﻧﺎر جﻴﻞ"
+    },
+    {
+      "id": "p2-57",
+      "name": "3L.    ﺳﻮﻧﺎر جﻴﻞ",
+      "wholesale": 50.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "3L.    ﺳﻮﻧﺎر جﻴﻞ",
+      "name_en": "3L.    ﺳﻮﻧﺎر جﻴﻞ"
+    },
+    {
+      "id": "p2-58",
+      "name": "4L.    ﺳﻮﻧﺎر جﻴﻞ",
+      "wholesale": 60.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "4L.    ﺳﻮﻧﺎر جﻴﻞ",
+      "name_en": "4L.    ﺳﻮﻧﺎر جﻴﻞ"
+    },
+    {
+      "id": "p2-59",
+      "name": "4L. ﺑﺎرﻛﺮ ﺳﻮﻧﺎر جﻴﻞ",
+      "wholesale": 70.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "4L. ﺑﺎرﻛﺮ ﺳﻮﻧﺎر جﻴﻞ",
+      "name_en": "4L. ﺑﺎرﻛﺮ ﺳﻮﻧﺎر جﻴﻞ"
+    },
+    {
+      "id": "p2-60",
+      "name": "ﻋﺎدي جﺮاﺣﺔ ﻣﻔﺮش رولﻞ",
+      "wholesale": 75.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "ﻋﺎدي جﺮاﺣﺔ ﻣﻔﺮش رولﻞ",
+      "name_en": "ﻋﺎدي جﺮاﺣﺔ ﻣﻔﺮش رولﻞ"
+    },
+    {
+      "id": "p2-61",
+      "name": "ﻣﻴﺪك جﺮاﺣﺔ ﻣﻔﺮش رولﻞ",
+      "wholesale": 145.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "ﻣﻴﺪك جﺮاﺣﺔ ﻣﻔﺮش رولﻞ",
+      "name_en": "ﻣﻴﺪك جﺮاﺣﺔ ﻣﻔﺮش رولﻞ"
+    },
+    {
+      "id": "p2-62",
+      "name": "Hi-tech ﻃــﺒـﻰ جـــﺎون",
+      "wholesale": 22.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "Hi-tech ﻃــﺒـﻰ جـــﺎون",
+      "name_en": "Hi-tech ﻃــﺒـﻰ جـــﺎون"
+    },
+    {
+      "id": "p2-63",
+      "name": "ﻋﺎدي    ﻃــﺒـﻰ جـــﺎون",
+      "wholesale": 20.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "ﻋﺎدي    ﻃــﺒـﻰ جـــﺎون",
+      "name_en": "ﻋﺎدي    ﻃــﺒـﻰ جـــﺎون"
+    },
+    {
+      "id": "p2-64",
+      "name": "ﻣﻴﺪﻳﻚ   ﻃــﺒـﻰ جـــﺎون",
+      "wholesale": 60.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "ﻣﻴﺪﻳﻚ   ﻃــﺒـﻰ جـــﺎون",
+      "name_en": "ﻣﻴﺪﻳﻚ   ﻃــﺒـﻰ جـــﺎون"
+    },
+    {
+      "id": "p2-65",
+      "name": "٥٢ق (ﻃﺒﻴﺔ ﻣﺮﻳﻠﺔ) ﻣﺎﻛﻨﺘﻮش",
+      "wholesale": 60.0,
+      "retail": 3.0,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "٥٢ق (ﻃﺒﻴﺔ ﻣﺮﻳﻠﺔ) ﻣﺎﻛﻨﺘﻮش",
+      "name_en": "٥٢ق (ﻃﺒﻴﺔ ﻣﺮﻳﻠﺔ) ﻣﺎﻛﻨﺘﻮش"
+    },
+    {
+      "id": "p2-66",
+      "name": "10% اﻛﺴﺠﻴﻦ ﻣﺎء",
+      "wholesale": 58.0,
+      "retail": 5.5,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "10% اﻛﺴﺠﻴﻦ ﻣﺎء",
+      "name_en": "10% اﻛﺴﺠﻴﻦ ﻣﺎء"
+    },
+    {
+      "id": "p2-67",
+      "name": "20% اﻛﺴﺠﻴﻦ ﻣﺎء",
+      "wholesale": 60.0,
+      "retail": 6.0,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "20% اﻛﺴﺠﻴﻦ ﻣﺎء",
+      "name_en": "20% اﻛﺴﺠﻴﻦ ﻣﺎء"
+    },
+    {
+      "id": "p2-68",
+      "name": "30% اﻛﺴﺠﻴﻦ ﻣﺎء",
+      "wholesale": 65.0,
+      "retail": 6.5,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "30% اﻛﺴﺠﻴﻦ ﻣﺎء",
+      "name_en": "30% اﻛﺴﺠﻴﻦ ﻣﺎء"
+    },
+    {
+      "id": "p2-69",
+      "name": "Surgical Gauze swab 100pi   ﻣﺼﺮي",
+      "wholesale": 160.0,
+      "retail": null,
+      "page": 2,
+      "category": "dressings",
+      "name_ar": "Surgical Gauze swab 100pi   ﻣﺼﺮي",
+      "name_en": "Surgical Gauze swab 100pi   ﻣﺼﺮي"
+    },
+    {
+      "id": "p2-70",
+      "name": "Surgical Gauze swab 100pi ﻣﺴﺘﻮرد",
+      "wholesale": 200.0,
+      "retail": null,
+      "page": 2,
+      "category": "dressings",
+      "name_ar": "Surgical Gauze swab 100pi ﻣﺴﺘﻮرد",
+      "name_en": "Surgical Gauze swab 100pi ﻣﺴﺘﻮرد"
+    },
+    {
+      "id": "p2-71",
+      "name": "4M (ق75)   8*6ﻻﺻﻖ درﻳﺴﻴﻨﺞ",
+      "wholesale": 65.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "4M (ق75)   8*6ﻻﺻﻖ درﻳﺴﻴﻨﺞ",
+      "name_en": "4M (ق75)   8*6ﻻﺻﻖ درﻳﺴﻴﻨﺞ"
+    },
+    {
+      "id": "p2-72",
+      "name": "4M (ق20) 12*10ﻻﺻﻖ درﻳﺴﻴﻨﺞ",
+      "wholesale": 50.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "4M (ق20) 12*10ﻻﺻﻖ درﻳﺴﻴﻨﺞ",
+      "name_en": "4M (ق20) 12*10ﻻﺻﻖ درﻳﺴﻴﻨﺞ"
+    },
+    {
+      "id": "p2-73",
+      "name": "4M (ق20) 18*10ﻻﺻﻖ درﻳﺴﻴﻨﺞ",
+      "wholesale": 60.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "4M (ق20) 18*10ﻻﺻﻖ درﻳﺴﻴﻨﺞ",
+      "name_en": "4M (ق20) 18*10ﻻﺻﻖ درﻳﺴﻴﻨﺞ"
+    },
+    {
+      "id": "p2-74",
+      "name": "4M (ق20) 35*10ﻻﺻﻖ درﻳﺴﻴﻨﺞ",
+      "wholesale": 70.0,
+      "retail": null,
+      "page": 2,
+      "category": "misc",
+      "name_ar": "4M (ق20) 35*10ﻻﺻﻖ درﻳﺴﻴﻨﺞ",
+      "name_en": "4M (ق20) 35*10ﻻﺻﻖ درﻳﺴﻴﻨﺞ"
+    },
+    {
+      "id": "p3-75",
+      "name": "4M 20pi      10*10 درﻳﺴﻴﻨﺞ",
+      "wholesale": 45.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "4M 20pi      10*10 درﻳﺴﻴﻨﺞ",
+      "name_en": "4M 20pi      10*10 درﻳﺴﻴﻨﺞ"
+    },
+    {
+      "id": "p3-76",
+      "name": "4M 15pi      20*10 درﻳﺴﻴﻨﺞ",
+      "wholesale": 45.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "4M 15pi      20*10 درﻳﺴﻴﻨﺞ",
+      "name_en": "4M 15pi      20*10 درﻳﺴﻴﻨﺞ"
+    },
+    {
+      "id": "p3-77",
+      "name": "4M 10pi      25*15 درﻳﺴﻴﻨﺞ",
+      "wholesale": 45.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "4M 10pi      25*15 درﻳﺴﻴﻨﺞ",
+      "name_en": "4M 10pi      25*15 درﻳﺴﻴﻨﺞ"
+    },
+    {
+      "id": "p3-78",
+      "name": "Royal dressing 6*8   ﻻﺻﻖ",
+      "wholesale": 1.0,
+      "retail": null,
+      "page": 3,
+      "category": "dressings",
+      "name_ar": "Royal dressing 6*8   ﻻﺻﻖ",
+      "name_en": "Royal dressing 6*8   ﻻﺻﻖ"
+    },
+    {
+      "id": "p3-79",
+      "name": "Royal dressing 10*12   ﻻﺻﻖ",
+      "wholesale": 2.0,
+      "retail": null,
+      "page": 3,
+      "category": "dressings",
+      "name_ar": "Royal dressing 10*12   ﻻﺻﻖ",
+      "name_en": "Royal dressing 10*12   ﻻﺻﻖ"
+    },
+    {
+      "id": "p3-80",
+      "name": "Royal dressing 10*18   ﻻﺻﻖ",
+      "wholesale": 3.0,
+      "retail": null,
+      "page": 3,
+      "category": "dressings",
+      "name_ar": "Royal dressing 10*18   ﻻﺻﻖ",
+      "name_en": "Royal dressing 10*18   ﻻﺻﻖ"
+    },
+    {
+      "id": "p3-81",
+      "name": "Royal dressing 10*35   ﻻﺻﻖ",
+      "wholesale": 4.5,
+      "retail": null,
+      "page": 3,
+      "category": "dressings",
+      "name_ar": "Royal dressing 10*35   ﻻﺻﻖ",
+      "name_en": "Royal dressing 10*35   ﻻﺻﻖ"
+    },
+    {
+      "id": "p3-82",
+      "name": "Royal dressing 10*",
+      "wholesale": 10.0,
+      "retail": 1.75,
+      "page": 3,
+      "category": "dressings",
+      "name_ar": "Royal dressing 10*",
+      "name_en": "Royal dressing 10*"
+    },
+    {
+      "id": "p3-83",
+      "name": "Royal dressing 10*",
+      "wholesale": 20.0,
+      "retail": 2.75,
+      "page": 3,
+      "category": "dressings",
+      "name_ar": "Royal dressing 10*",
+      "name_en": "Royal dressing 10*"
+    },
+    {
+      "id": "p3-84",
+      "name": "Royal dressing 15*",
+      "wholesale": 25.0,
+      "retail": 4.0,
+      "page": 3,
+      "category": "dressings",
+      "name_ar": "Royal dressing 15*",
+      "name_en": "Royal dressing 15*"
+    },
+    {
+      "id": "p3-85",
+      "name": "Vaselinated dressing 10*10 100pi",
+      "wholesale": 470.0,
+      "retail": 5.0,
+      "page": 3,
+      "category": "dressings",
+      "name_ar": "Vaselinated dressing 10*10 100pi",
+      "name_en": "Vaselinated dressing 10*10 100pi"
+    },
+    {
+      "id": "p3-86",
+      "name": "Vaselinated dressing 10*20 50pi",
+      "wholesale": 370.0,
+      "retail": 7.75,
+      "page": 3,
+      "category": "dressings",
+      "name_ar": "Vaselinated dressing 10*20 50pi",
+      "name_en": "Vaselinated dressing 10*20 50pi"
+    },
+    {
+      "id": "p3-87",
+      "name": "Eye patch ﺻﻐﻴﺮ/ﻛﺒﻴﺮ pi",
+      "wholesale": 40.0,
+      "retail": 45.0,
+      "page": 3,
+      "category": "dressings",
+      "name_ar": "Eye patch ﺻﻐﻴﺮ/ﻛﺒﻴﺮ pi",
+      "name_en": "Eye patch ﺻﻐﻴﺮ/ﻛﺒﻴﺮ pi"
+    },
+    {
+      "id": "p3-88",
+      "name": "ﻛﻴﻠﻮ ﻗﻄﻦ",
+      "wholesale": 100.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "ﻛﻴﻠﻮ ﻗﻄﻦ",
+      "name_en": "ﻛﻴﻠﻮ ﻗﻄﻦ"
+    },
+    {
+      "id": "p3-89",
+      "name": "ﻛﻴﻠﻮ 1/2 ﻗﻄﻦ",
+      "wholesale": 50.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "ﻛﻴﻠﻮ 1/2 ﻗﻄﻦ",
+      "name_en": "ﻛﻴﻠﻮ 1/2 ﻗﻄﻦ"
+    },
+    {
+      "id": "p3-90",
+      "name": "ﻛﻴﻠﻮ اﻷﺻﻠﻲ الﻤﺤﻠﺔ ﻗﻄﻦ",
+      "wholesale": 150.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "ﻛﻴﻠﻮ اﻷﺻﻠﻲ الﻤﺤﻠﺔ ﻗﻄﻦ",
+      "name_en": "ﻛﻴﻠﻮ اﻷﺻﻠﻲ الﻤﺤﻠﺔ ﻗﻄﻦ"
+    },
+    {
+      "id": "p3-91",
+      "name": "ﻛﻴﻠﻮ1/2 اﻷﺻﻠﻲ الﻤﺤﻠﺔ ﻗﻄﻦ",
+      "wholesale": 75.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "ﻛﻴﻠﻮ1/2 اﻷﺻﻠﻲ الﻤﺤﻠﺔ ﻗﻄﻦ",
+      "name_en": "ﻛﻴﻠﻮ1/2 اﻷﺻﻠﻲ الﻤﺤﻠﺔ ﻗﻄﻦ"
+    },
+    {
+      "id": "p3-92",
+      "name": "50pi   ﺳﻢ 5 ﺷﺎش",
+      "wholesale": 60.0,
+      "retail": 1.3,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "50pi   ﺳﻢ 5 ﺷﺎش",
+      "name_en": "50pi   ﺳﻢ 5 ﺷﺎش"
+    },
+    {
+      "id": "p3-93",
+      "name": "50pi    ﺳﻢ7 ﺷﺎش",
+      "wholesale": 85.0,
+      "retail": 1.8,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "50pi    ﺳﻢ7 ﺷﺎش",
+      "name_en": "50pi    ﺳﻢ7 ﺷﺎش"
+    },
+    {
+      "id": "p3-94",
+      "name": "50pi  ﺳﻢ10 ﺷﺎش",
+      "wholesale": 112.0,
+      "retail": 2.34,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "50pi  ﺳﻢ10 ﺷﺎش",
+      "name_en": "50pi  ﺳﻢ10 ﺷﺎش"
+    },
+    {
+      "id": "p3-95",
+      "name": "25pi   ﺳﻢ15 ﺷﺎش",
+      "wholesale": 90.0,
+      "retail": 3.7,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "25pi   ﺳﻢ15 ﺷﺎش",
+      "name_en": "25pi   ﺳﻢ15 ﺷﺎش"
+    },
+    {
+      "id": "p3-96",
+      "name": "الﻤﺤﻠﺔ   ﺳﻢ5 ﺷﺎش",
+      "wholesale": 7.25,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "الﻤﺤﻠﺔ   ﺳﻢ5 ﺷﺎش",
+      "name_en": "الﻤﺤﻠﺔ   ﺳﻢ5 ﺷﺎش"
+    },
+    {
+      "id": "p3-97",
+      "name": "الﻤﺤﻠﺔ    ﺳﻢ7 ﺷﺎش",
+      "wholesale": 9.5,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "الﻤﺤﻠﺔ    ﺳﻢ7 ﺷﺎش",
+      "name_en": "الﻤﺤﻠﺔ    ﺳﻢ7 ﺷﺎش"
+    },
+    {
+      "id": "p3-98",
+      "name": "الﻤﺤﻠﺔ  ﺳﻢ10 ﺷﺎش",
+      "wholesale": 14.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "الﻤﺤﻠﺔ  ﺳﻢ10 ﺷﺎش",
+      "name_en": "الﻤﺤﻠﺔ  ﺳﻢ10 ﺷﺎش"
+    },
+    {
+      "id": "p3-99",
+      "name": "ﺳﻢ5 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ",
+      "wholesale": 35.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "ﺳﻢ5 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ",
+      "name_en": "ﺳﻢ5 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ"
+    },
+    {
+      "id": "p3-100",
+      "name": "ﺳﻢ7.5 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ",
+      "wholesale": 50.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "ﺳﻢ7.5 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ",
+      "name_en": "ﺳﻢ7.5 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ"
+    },
+    {
+      "id": "p3-101",
+      "name": "ﺳﻢ10 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ",
+      "wholesale": 65.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "ﺳﻢ10 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ",
+      "name_en": "ﺳﻢ10 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ"
+    },
+    {
+      "id": "p3-102",
+      "name": "٨ق (ﻣﺴﺘﺸﻔﻴﺎت) ﺳﻢ5 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ",
+      "wholesale": 220.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "٨ق (ﻣﺴﺘﺸﻔﻴﺎت) ﺳﻢ5 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ",
+      "name_en": "٨ق (ﻣﺴﺘﺸﻔﻴﺎت) ﺳﻢ5 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ"
+    },
+    {
+      "id": "p3-103",
+      "name": "٦ق (ﻣﺴﺘﺸﻔﻴﺎت) ﺳﻢ7.5 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ",
+      "wholesale": 220.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "٦ق (ﻣﺴﺘﺸﻔﻴﺎت) ﺳﻢ7.5 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ",
+      "name_en": "٦ق (ﻣﺴﺘﺸﻔﻴﺎت) ﺳﻢ7.5 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ"
+    },
+    {
+      "id": "p3-104",
+      "name": "٤ق (ﻣﺴﺘﺸﻔﻴﺎت) ﺳﻢ10 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ",
+      "wholesale": 220.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "٤ق (ﻣﺴﺘﺸﻔﻴﺎت) ﺳﻢ10 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ",
+      "name_en": "٤ق (ﻣﺴﺘﺸﻔﻴﺎت) ﺳﻢ10 ﺑﻼﺳﺖ ﺳﻴﻠﻚ ﺑﻼﺳﺘﺮ"
+    },
+    {
+      "id": "p3-105",
+      "name": "أولﻲ درجﺔ ﺻﻴﻨﻲ ﺗﺮﻣﻮﻣﺘﺮ",
+      "wholesale": 45.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "أولﻲ درجﺔ ﺻﻴﻨﻲ ﺗﺮﻣﻮﻣﺘﺮ",
+      "name_en": "أولﻲ درجﺔ ﺻﻴﻨﻲ ﺗﺮﻣﻮﻣﺘﺮ"
+    },
+    {
+      "id": "p3-106",
+      "name": "Ross max      ﺗﺮﻣﻮﻣﺘﺮ",
+      "wholesale": 110.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "Ross max      ﺗﺮﻣﻮﻣﺘﺮ",
+      "name_en": "Ross max      ﺗﺮﻣﻮﻣﺘﺮ"
+    },
+    {
+      "id": "p3-107",
+      "name": "Granzia          ﺗﺮﻣﻮﻣﺘﺮ",
+      "wholesale": 80.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "Granzia          ﺗﺮﻣﻮﻣﺘﺮ",
+      "name_en": "Granzia          ﺗﺮﻣﻮﻣﺘﺮ"
+    },
+    {
+      "id": "p3-108",
+      "name": "ﺻﻴﻨﻲ      ﻃﺒﻴﺔ ﺳﻤﺎﻋﺔ",
+      "wholesale": 120.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "ﺻﻴﻨﻲ      ﻃﺒﻴﺔ ﺳﻤﺎﻋﺔ",
+      "name_en": "ﺻﻴﻨﻲ      ﻃﺒﻴﺔ ﺳﻤﺎﻋﺔ"
+    },
+    {
+      "id": "p3-109",
+      "name": "Rose max ﻃﺒﻴﺔ ﺳﻤﺎﻋﺔ",
+      "wholesale": 180.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "Rose max ﻃﺒﻴﺔ ﺳﻤﺎﻋﺔ",
+      "name_en": "Rose max ﻃﺒﻴﺔ ﺳﻤﺎﻋﺔ"
+    },
+    {
+      "id": "p3-110",
+      "name": "Granzia    ﻃﺒﻴﺔ ﺳﻤﺎﻋﺔ",
+      "wholesale": 200.0,
+      "retail": null,
+      "page": 3,
+      "category": "misc",
+      "name_ar": "Granzia    ﻃﺒﻴﺔ ﺳﻤﺎﻋﺔ",
+      "name_en": "Granzia    ﻃﺒﻴﺔ ﺳﻤﺎﻋﺔ"
+    }
+  ]
+}

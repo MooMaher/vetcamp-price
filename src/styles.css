@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth font rendering */
+html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+:root {
+  color-scheme: light;
+}
+
+::selection { background: rgba(23, 151, 166, .22); }
+
+/* nice scrollbar (light) */
+*::-webkit-scrollbar { height: 10px; width: 10px; }
+*::-webkit-scrollbar-thumb { background: rgba(14, 92, 102, .25); border-radius: 999px; }
+*::-webkit-scrollbar-track { background: rgba(11, 46, 51, .05); }
